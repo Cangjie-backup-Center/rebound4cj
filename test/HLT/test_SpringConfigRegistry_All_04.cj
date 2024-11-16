@@ -1,0 +1,20 @@
+// 3rd_party_lib:rebound4cj/target/release/rebound
+
+import rebound.*
+@Test
+public class TestSpringConfigRegistry{
+    /**
+    public class SpringConfigRegistry
+    public static func getInstance(): SpringConfigRegistry
+    public func addSpringConfig(springConfig: ?SpringConfig, configName: ?String): Bool
+    public func removeSpringConfig(springConfig: ?SpringConfig): Bool
+    public func getAllSpringConfig(): Map<SpringConfig, String>
+    public func removeAllSpringConfig(): Unit
+    **/
+    @TestCase
+    func test_SpringConfigRegistry_getAllSpringConfig_04(): Unit {
+        var springconfigregistry=SpringConfigRegistry.getInstance()
+        @Assert(springconfigregistry.getAllSpringConfig().size,1)
+    }
+}
+

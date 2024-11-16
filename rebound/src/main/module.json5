@@ -1,9 +1,0 @@
-{
-  "module": {
-    "name": "rebound",
-    "type": "har",
-    "deviceTypes": [
-      "default"
-    ]
-  }
-}
