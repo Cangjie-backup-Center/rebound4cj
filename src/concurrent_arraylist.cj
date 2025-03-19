@@ -4,13 +4,13 @@
 
 package rebound
 
-internal import std.sync.ReentrantMutex
+internal import std.sync.Mutex
 
 public class ConcurrentArrayList<T> where T <: Hashable & Equatable<T> {
 
     var arr: Array<T> = Array<T>(16, repeat: unsafe {zeroValue<T>()})
     var size: Int64 = 0
-    let lock: ReentrantMutex = ReentrantMutex()
+    let lock: Mutex = Mutex()
 
     init() {}
 
