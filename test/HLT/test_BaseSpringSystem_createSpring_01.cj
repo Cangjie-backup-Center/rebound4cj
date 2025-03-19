@@ -21,8 +21,8 @@ public class TestBaseSpringSystemCreateSpring{
         var springActs=ArrayList<Spring>()
         for(_ in 0..10){
             var spring=baseSpringSystem.createSpring()
-            springOris.append(spring)
-            springActs.append(baseSpringSystem.getSpringById(spring.getId()).getOrThrow())
+            springOris.add(spring)
+            springActs.add(baseSpringSystem.getSpringById(spring.getId()).getOrThrow())
         }
         for(index in 0..10){
            @Assert(springOris[index].getId(),springActs[index].getId())

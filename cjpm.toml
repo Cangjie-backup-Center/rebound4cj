@@ -4,9 +4,12 @@
 [target.x86_64-linux-ohos]
   compile-option = "-B \"${DEVECO_CANGJIE_HOME}/compiler/third_party/llvm/bin\" -B \"${DEVECO_CANGJIE_HOME}/musl/usr/lib/x86_64-linux-ohos\" -L \"${DEVECO_CANGJIE_HOME}/musl/usr/lib/x86_64-linux-ohos\" -L \"${DEVECO_CANGJIE_HOME}/build/linux_ohos_x86_64_llvm/openssl\" --sysroot \"${DEVECO_CANGJIE_HOME}/musl\""
 
+[target.x86_64-unknown-linux-gnu.bin-dependencies]
+  path-option = []
+
 [package]
-  cjc-version = "0.58.3"
-  compile-option = "--int-overflow=wrapping"
+  cjc-version = "0.60.5"
+  compile-option = "-O2 --int-overflow=wrapping"
   description = "CangjieUI Application"
   link-option = ""
   name = "rebound"

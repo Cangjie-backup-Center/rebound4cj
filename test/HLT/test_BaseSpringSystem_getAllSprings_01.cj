@@ -26,7 +26,7 @@ public class TestBaseSpringSystemGetAllSprings{
         var springOris=ArrayList<Spring>()
         for(_ in 0..10){
             var spring=baseSpringSystem.createSpring()
-            springOris.append(spring)
+            springOris.add(spring)
         }
         var springActs=baseSpringSystem.getAllSprings()
         for(index in 0..10){
