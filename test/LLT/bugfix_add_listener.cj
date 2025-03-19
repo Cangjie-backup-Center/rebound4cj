@@ -10,7 +10,7 @@ import rebound.*
 
 main(): Int64 {
     var test = TestSpringListener()
-    test.test_BaseSpringSystem_addListener_02()
+    test.test_BaseSpringSystem_Loop_01()
     return 0
 }
 
