@@ -1,5 +1,8 @@
+## 1.0.2
+- 适配 cangjie support plugin 5.1.0.828
+
 ## 1.0.1
-- 适配 cangjieUI B117 版本
+- 适配 cangjie support plugin B117
 
 ## 1.0.0
 
